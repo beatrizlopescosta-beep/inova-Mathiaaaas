@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Universo Sombrio de A Causa Secreta - Machado de Assis</title>
+    <meta name="description" content="Exploração acadêmica da obra-prima de Machado de Assis sobre sadismo e perversão na literatura brasileira do século XIX">
+    
+    <link rel="icon" type="image/svg+xml" href="vite.svg">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+        :root {
+            --background: 44 60% 91%;
+            --foreground: 207 11% 19%;
+            --primary: 358 76% 20%;
+            --primary-foreground: 44 60% 91%;
+            --accent: 23 58% 55%;
+            --card: 44 60% 91%;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "EB Garamond", "Crimson Text", Georgia, serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+            background-color: hsl(var(--background));
+        }
+
+        .paper-texture {
+            position: relative;
+            background-color: hsl(var(--card));
+        }
+        .paper-texture::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+              repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(88, 15, 12, 0.03) 2px, rgba(88, 15, 12, 0.03) 4px),
+              repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(88, 15, 12, 0.03) 2px, rgba(88, 15, 12, 0.03) 4px);
+            opacity: 0.5;
+            pointer-events: none;
+        }
+        .vintage-shadow {
+            box-shadow: 
+              0 2px 4px rgba(43, 49, 54, 0.1),
+              0 8px 16px rgba(88, 15, 12, 0.15),
+              inset 0 1px 0 rgba(247, 239, 216, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen bg-background">

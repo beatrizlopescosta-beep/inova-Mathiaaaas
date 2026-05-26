@@ -1,0 +1,53 @@
+        <!-- ==================== HEADER ==================== -->
+        <header class="sticky top-0 z-50 bg-primary text-primary-foreground shadow-md border-b-4 border-accent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between py-4">
+                    
+                    <!-- Logo -->
+                    <a href="#" class="flex flex-col group">
+                        <span class="text-xl md:text-2xl font-bold tracking-tight group-hover:text-accent transition-colors duration-300">O Universo Sombrio de</span>
+                        <span class="text-2xl md:text-3xl font-bold italic group-hover:text-accent transition-colors duration-300">A Causa Secreta</span>
+                    </a>
+
+                    <!-- Menu Desktop -->
+                    <nav class="hidden lg:flex items-center gap-1">
+                        <a href="#" class="px-4 py-2 text-sm font-medium text-accent bg-primary-foreground/10 border-b-2 border-accent rounded">Home</a>
+                        <a href="/trama" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">A Trama</a>
+                        <a href="/analise" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Análise Psicológica</a>
+                        <a href="/adaptacoes" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Adaptações</a>
+                        <a href="/acervo" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Acervo</a>
+                        <a href="/curiosidades" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Curiosidades</a>
+                        <a href="/quiz" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Quiz</a>
+                        <a href="/linha-tempo" class="px-4 py-2 text-sm font-medium hover:text-accent hover:bg-primary-foreground/10 rounded transition-all">Linha do Tempo</a>
+                    </nav>
+
+                    <!-- Menu Mobile Button -->
+                    <button id="mobile-menu-button" class="lg:hidden text-3xl text-primary-foreground hover:text-accent transition-colors">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="relative min-h-[100dvh] flex items-center justify-center overflow-hidden">
+            <img src="./O Universo Sombrio de A Causa Secreta - Machado de Assis_files/photo-1685073129673-2b333dbcb69d" 
+                 alt="Máscara teatral vintage simbolizando a dualidade e o segredo" 
+                 class="absolute inset-0 w-full h-full object-cover">
+            
+            <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-background"></div>
+            
+            <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 tracking-tight">A Máscara Social</h1>
+                <p class="text-2xl md:text-3xl text-accent font-semibold mb-8 italic">"Tempo é de contar a história sem rebuço"</p>
+                <p class="text-lg md:text-xl text-white/90 leading-relaxed max-w-2xl mx-auto mb-12">
+                    Uma jornada pelas profundezas do sadismo humano através da obra-prima de Machado de Assis. 
+                    Publicado em 1885, <span class="italic">A Causa Secreta</span> permanece como um dos mais perturbadores estudos sobre a perversão na literatura brasileira.
+                </p>
+                <a href="/trama">
+                    <button class="inline-flex items-center justify-center gap-2 font-medium text-lg px-10 py-6 bg-primary hover:bg-primary/90 text-primary-foreground rounded-md transition-all active:scale-95 shadow-lg">
+                        Adentrar a Narrativa
+                    </button>
+                </a>
+            </div>
+        </section>
